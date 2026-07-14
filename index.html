@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quito Coffee Roasters - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+   <header>
+        <div class="header-branding">
+            <h1>☕ Quito Coffee Roasters</h1>
+            <p id="fraseDia">"Gracias por preferirnos disfruta tu Coffee :3 "</p>
+        </div>
+        
+        <section class="clima-widget" aria-live="polite">
+            <button type="button" id="btnClima">Ver Clima en Quito</button>
+            <p id="mensajeClima"></p>
+            <div id="contenedorClima"></div>
+        </section>
+    </header>
+
+    <main>
+        <section id="seccion-catalogo">
+            <h2>Nuestros Cafés de Especialidad</h2>
+            <p style="margin-bottom: 15px; color: #5d4037;">Busca tu café favorito:</p>
+            
+            <div class="filtros-contenedor">
+                <input type="text" id="buscador" placeholder="Buscar café por nombre..." aria-label="Buscar café">
+                <select id="filtroOrigen" aria-label="Filtrar por origen">
+                    <option value="todos">Todos los orígenes</option>
+                    <option value="Ecuador">Ecuador</option>
+                    <option value="Colombia">Colombia</option>
+                    <option value="Brasil">Brasil</option>
+                    <option value="Etiopía">Etiopía</option>
+                </select>
+            </div>
+            
+            <div id="catalogoCafes" class="grid-cafes"></div>
+        </section>
+
+        <section id="seccion-carrito">
+            <h2>🛒 Tu Pedido (Pago en USD)</h2>
+            <div id="itemsCarrito">
+                <p>El carrito está vacío. ¡Elige un gran café del catálogo!</p>
+            </div>
+            
+            <div class="calculo-envio">
+                <label for="selectZona"><strong>Zona de entrega en Quito:</strong></label>
+                <select id="selectZona">
+                    <option value="0">Seleccione zona de envío...</option>
+                    <option value="2.50">Norte ($2.50)</option>
+                    <option value="1.80">Centro ($1.80)</option>
+                    <option value="3.00">Sur ($3.00)</option>
+                    <option value="3.50">Valles ($3.50)</option>
+                </select>
+            </div>
+
+            <div class="totales">
+                <p>Subtotal: $<span id="subtotal">0.00</span></p>
+                <p>Envío: $<span id="costoEnvio">0.00</span></p>
+                <h3>Total a Pagar: $<span id="totalPedido">0.00</span></h3>
+                
+                <button type="button" id="btnConvertir">Convertir referencia a EUR (€)</button>
+                <p id="totalEur" style="display: none; font-weight: bold; margin-top: 10px; color: #2e7d32;"></p>
+            </div>
+        </section>
+
+        <section id="seccion-contacto">
+            <h2>Escríbenos</h2>
+            <form id="formularioContacto">
+                <input type="text" id="nombre" placeholder="Nombre completo" required>
+                <input type="email" id="email" placeholder="Correo electrónico" required>
+                <input type="tel" id="telefono" placeholder="Número de teléfono (Ej. 099xxxxxxx)" required>
+                <textarea id="mensajeForm" placeholder="¿Tienes alguna duda sobre nuestros granos de especialidad?" required></textarea>
+                <button type="submit">Enviar Mensaje</button>
+                <p id="mensajeFeedback" style="margin-top: 10px; font-weight: bold;"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>📍 Centro Histórico, Quito, Ecuador | Horario: Lunes a Sábado 08:00 - 20:00</p>
+        <p>Desarrollado por un estudiante de ConQuito &copy; 2026</p>
+    </footer>
+
+    <script src="js/clima.js"></script>
+</body>
+</html>
