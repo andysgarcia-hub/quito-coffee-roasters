@@ -1,12 +1,12 @@
 :root {
-    --cafe-oscuro: #2b1810;     /* Un marrón más profundo y premium */
-    --cafe-medio: #6f4e37;      /* Tono café tostado clásico */
-    --crema-claro: #faf8f5;     /* Fondo de pantalla ultra limpio */
-    --crema-oscuro: #f3ece7;    /* Fondo suave para las tarjetas */
-    --texto-oscuro: #23120b;    /* Color de letra con excelente contraste */
+    --cafe-oscuro: #2b1810;     
+    --cafe-medio: #6f4e37;      
+    --crema-claro: #faf8f5;    
+    --crema-oscuro: #f3ece7;    
+    --texto-oscuro: #23120b;    
     --texto-blanco: #ffffff;
-    --borde-decorativo: #e3d5ca;/* Bordes suaves y elegantes */
-    --exito-verde: #2d6a4f;     /* Verde bosque para elementos positivos */
+    --borde-decorativo: #e3d5ca;
+    --exito-verde: #2d6a4f;     
 }
 
 
