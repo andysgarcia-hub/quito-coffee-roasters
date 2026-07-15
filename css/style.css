@@ -1,6 +1,3 @@
-/* ==========================================================================
-   1. VARIABLES DE COLOR CORPORATIVAS (Rúbrica Criterio 2)
-   ========================================================================== */
 :root {
     --cafe-oscuro: #2b1810;     /* Un marrón más profundo y premium */
     --cafe-medio: #6f4e37;      /* Tono café tostado clásico */
@@ -12,9 +9,7 @@
     --exito-verde: #2d6a4f;     /* Verde bosque para elementos positivos */
 }
 
-/* ==========================================================================
-   2. ESTILOS GENERALES
-   ========================================================================== */
+
 * {
     margin: 0;
     padding: 0;
