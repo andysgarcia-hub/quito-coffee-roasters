@@ -22,10 +22,6 @@ body {
     color: var(--texto-oscuro);
     line-height: 1.6;
 }
-
-/* ==========================================================================
-   3. ENCABEZADO (HEADER) - Flexbox de Alta Gama (Título Izq / Clima Der)
-   ========================================================================== */
 header {
     background: linear-gradient(135deg, var(--cafe-oscuro) 0%, #1c0e0a 100%);
     color: var(--texto-blanco);
@@ -58,8 +54,6 @@ header h1 {
     margin-top: 5px;
     font-weight: 300;
 }
-
-/* Widget de Clima Moderno (Efecto Glassmorphism) */
 .clima-widget {
     background: rgba(255, 255, 255, 0.08);
     backdrop-filter: blur(10px); /* Desenfoque de fondo elegante */
@@ -98,9 +92,6 @@ header h1 {
     box-shadow: 0 6px 12px rgba(0,0,0,0.15);
 }
 
-/* ==========================================================================
-   4. LAYOUT PRINCIPAL (MAIN)
-   ========================================================================== */
 main {
     max-width: 1200px;
     margin: 40px auto;
@@ -125,9 +116,6 @@ section h2 {
     padding-bottom: 10px;
 }
 
-/* ==========================================================================
-   5. FILTROS Y CONTROLES DEL CATÁLOGO
-   ========================================================================== */
 .filtros-contenedor {
     display: flex;
     flex-wrap: wrap;
@@ -163,17 +151,11 @@ section h2 {
     background-color: var(--texto-blanco);
     box-shadow: 0 0 0 3px rgba(111, 78, 55, 0.15);
 }
-
-/* ==========================================================================
-   6. GRID DEL CATÁLOGO DE CAFÉS
-   ========================================================================== */
 .grid-cafes {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 25px;
 }
-
-/* Tarjetas individuales de café */
 .tarjeta-item {
     background-color: var(--crema-oscuro);
     border: 1px solid var(--borde-decorativo);
@@ -197,8 +179,6 @@ section h2 {
     font-weight: 700;
     margin-bottom: 6px;
 }
-
-/* Estilo para las etiquetas de origen */
 .tarjeta-item span {
     display: inline-block;
     font-weight: 600;
@@ -206,8 +186,6 @@ section h2 {
     font-size: 0.75rem;
     letter-spacing: 0.5px;
 }
-
-/* Botón de compra dentro de la tarjeta */
 .tarjeta-item button {
     background-color: var(--cafe-oscuro);
     color: var(--texto-blanco);
@@ -227,12 +205,8 @@ section h2 {
 }
 
 .tarjeta-item button:active {
-    transform: scale(0.98); /* Pequeña compresión visual al hacer clic */
+    transform: scale(0.98); 
 }
-
-/* ==========================================================================
-   7. SECCIÓN CARRITO Y CALCULADORA
-   ========================================================================== */
 .calculo-envio {
     margin: 20px 0;
 }
@@ -286,10 +260,6 @@ section h2 {
     background-color: var(--cafe-oscuro);
     transform: translateY(-1px);
 }
-
-/* ==========================================================================
-   8. FORMULARIO DE CONTACTO
-   ========================================================================== */
 #formularioContacto {
     display: flex;
     flex-direction: column;
@@ -330,9 +300,6 @@ section h2 {
     background-color: var(--cafe-medio);
 }
 
-/* ==========================================================================
-   9. PIE DE PÁGINA (FOOTER)
-   ========================================================================== */
 footer {
     background-color: var(--cafe-oscuro);
     color: var(--texto-blanco);
